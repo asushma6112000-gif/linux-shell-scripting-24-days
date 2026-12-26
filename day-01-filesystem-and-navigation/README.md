@@ -618,3 +618,6 @@ Upcoming commands:
 - `locate`
 
 Goal: Learn file management practically and explain the commands confidently in junior Cloud & DevOps interviews.
+
+## Lab Verification Screenshot
+![Day 1 Hard vs Soft Link Lab](./screenshots/day-01-hard-vs-soft-link.png)
